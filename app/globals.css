@@ -1,0 +1,91 @@
+:root {
+  --ap-bg:#f7f7fb;
+  --ap-card:#ffffff;
+  --ap-border:#e5e7eb;
+  --ap-text:#111827;
+  --ap-sub:#6b7280;
+  --ap-brand:#0ea5e9;
+}
+
+@media (prefers-color-scheme: dark){
+  :root {
+    --ap-bg:#0b0d12;
+    --ap-card:#0f131a;
+    --ap-border:#1f2937;
+    --ap-text:#e5e7eb;
+    --ap-sub:#9ca3af;
+    --ap-brand:#38bdf8;
+  }
+}
+
+html, body { background: var(--ap-bg); color: var(--ap-text); }
+
+/* your styles including .ap-price-cards */
+.ap-price-cards{
+  margin-top: 14px;
+  display:grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+.ap-price-card{
+  border: 1px solid var(--ap-border);
+  border-radius: 16px;
+  padding: 16px;
+  background: var(--ap-card);
+}
+.ap-cap{
+  font-size: 11px;
+  color: var(--ap-sub);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+.ap-big{
+  font-size: 32px;
+  font-weight: 800;
+  margin-top: 4px;
+}
+.ap-footnote{
+  margin-top: 10px;
+  color: var(--ap-sub);
+  font-size: 12px;
+}
+/* Make <select> match input styling */
+.ap-field select{
+  padding:10px 12px;
+  border:1px solid var(--ap-border);
+  border-radius:10px;
+  background:transparent;
+  color:var(--ap-text);
+  font-size:14px;
+  outline:none;
+  appearance:auto;
+}
+.ap-field select:focus{
+  border-color: var(--ap-brand);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--ap-brand) 25%, transparent);
+}
+/* Make <select>, <button>, and <input type=range> match styling */
+.ap-field select,
+.ap-btn {
+  padding:10px 12px;
+  border:1px solid var(--ap-border);
+  border-radius:10px;
+  background:transparent;
+  color:var(--ap-text);
+  font-size:14px;
+  outline:none;
+}
+.ap-btn {
+  background: var(--ap-brand);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+}
+.ap-btn:hover { filter: brightness(0.95); }
+
+.ap-field input[type="range"] {
+  width: 100%;
+  accent-color: var(--ap-brand);
+  height: 28px;
+}
